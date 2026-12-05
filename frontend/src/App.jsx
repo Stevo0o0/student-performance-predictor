@@ -189,7 +189,7 @@ function App() {
     setPrediction(null)
 
     try {
-      const response = await fetch('https://student-performance-predictor-api-igww.onrender.com/predict', {
+      const response = await fetch('https://student-performance-predictor-api-igwv.onrender.com/predict', {
         method: 'POST',
         headers: {
           'Content-Type': 'application/json',
