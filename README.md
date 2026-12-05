@@ -132,5 +132,4 @@ The API also provides interactive documentation at `/docs`, where the prediction
 
 - The saved model artifact is stored in `backend/models/student_performance_model.pkl`.
 - The backend loads the saved model and scaler and uses the same feature preparation expected by the trained model.
-- The backend currently allows requests from the local Vite development origin, `http://localhost:5173`. Update the CORS configuration when using a different frontend origin or deploying the application.
 - This project is an academic demonstration. Predictions are estimates from a machine learning model and should not be treated as definitive assessments of a student's ability.
